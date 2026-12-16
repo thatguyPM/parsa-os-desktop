@@ -1,0 +1,11 @@
+node_modules/
+dist/
+src-tauri/target/
+remote-checkout/
+ParsamirzaOS/
+.env
+.env.*
+!.env.example
+*.log
+*.key
+*.tsbuildinfo
